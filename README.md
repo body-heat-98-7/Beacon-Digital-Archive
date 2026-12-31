@@ -2,7 +2,7 @@
 
 **An interactive archive of four decades at Hohai University (1986–2026)**
 
-I independently developed this website for a web design competition celebrating the 40th anniversary of Hohai University’s College of Information Science and Engineering. Visitors can open historical records, compare photographs across decades, and leave a message for the anniversary.
+Beacon is an interactive archive created for a web design competition celebrating the 40th anniversary of Hohai University’s College of Information Science and Engineering. Visitors can open historical records, compare photographs across decades, and leave a message for the anniversary.
 
 [View the five-page English portfolio (PDF)](docs/Beacon-Competition-Edition.pdf) · [Browse the original Chinese interface](screenshots/)
 
@@ -38,6 +38,6 @@ The final section invites visitors to add their own anniversary wishes. The rive
 
 I used HTML, CSS, and JavaScript for the interactive exhibits, with Node.js and SQLite serving the archive records. On smaller screens, photos and text stack vertically for easier reading.
 
-**Developer:** [Xingyu Chen](https://github.com/body-heat-98-7) · [LinkedIn](https://www.linkedin.com/in/xingyu-chen-33156b458/)
+**Project contributor:** [Xingyu Chen](https://github.com/body-heat-98-7) · [LinkedIn](https://www.linkedin.com/in/xingyu-chen-33156b458/)
 
 This repository contains the competition portfolio and screenshots only. The application source code is not published here.
